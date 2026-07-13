@@ -1,7 +1,4 @@
---[[
-	WARNING: Heads up! This script has not been verified by ScriptBlox. Use at your own risk!
-]]
--- More open source scripts at https://xan.bar
+
 -- This WILL NOT WORK ON LOW UNC EXECUTORS LIKE XENO
 local function SafeDrawing(type)
     local success, result = pcall(function()
